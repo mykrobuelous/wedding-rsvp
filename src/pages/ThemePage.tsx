@@ -150,10 +150,6 @@ const ThemePage = () => {
                                 <p className="font-serif text-base leading-tight md:text-lg">
                                     {name}
                                 </p>
-
-                                <p className="text-[10px] tracking-[0.2em] uppercase opacity-70">
-                                    {hex}
-                                </p>
                             </div>
                         ))}
                     </div>
