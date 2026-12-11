@@ -124,10 +124,9 @@ const ThemePage = () => {
 
                 {/* 🧩 WEDDING THEME DESCRIPTION */}
                 <p className="max-w-2xl text-base leading-relaxed md:text-lg">
-                    Inspired by the softness of butter yellow and the richness of mocha brown, our
-                    wedding embraces a celebration of warmth, romance, and understated
-                    sophistication — where every delicate detail reflects the timeless beauty of
-                    love.
+                    We invite you to celebrate with us in formal attire inspired by the soft,
+                    timeless tones of butter yellow and mocha brown. Think evening gowns, suits, or
+                    barongs as we dress up for a romantic night together
                 </p>
 
                 {/* 🧩 COLOR PALETTE */}
