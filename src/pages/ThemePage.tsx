@@ -40,6 +40,10 @@ const PALETTE: Palette[] = [
         name: 'Almond',
         hex: '#E9DFD1',
     },
+    {
+        name: 'Honey Dust',
+        hex: '#CFA962',
+    },
 ];
 
 const ATTIRE: Attire[] = [
@@ -135,7 +139,7 @@ const ThemePage = () => {
                         The Color Palette
                     </p>
 
-                    <div className="mt-8 grid grid-cols-3 gap-x-6 gap-y-8 sm:gap-x-12 md:gap-x-16">
+                    <div className="mt-8 grid grid-cols-2 gap-x-6 gap-y-8 sm:grid-cols-4 sm:gap-x-12 md:gap-x-16">
                         {PALETTE.map(({ name, hex }) => (
                             <div key={name} className="flex flex-col items-center gap-3">
                                 {/* 🧩 COLOR SWATCH */}

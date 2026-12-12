@@ -2,7 +2,7 @@
 import Monogram from '../shared/components/Monogram';
 
 // 🧩 IMAGE IMPORT
-// import CoupleImage from '../assets/images/couple.jpg';
+import CoupleImage from '../shared/assets/couple-picture.png';
 
 /* ===================================================================== */
 /*🧩 EVENT PAGE - Wedding introduction and celebration of love*/
@@ -11,25 +11,17 @@ import Monogram from '../shared/components/Monogram';
 // Bottom padding keeps the content clear of the fixed Dock.
 
 const EventPage = () => {
-    const coupleImage = null;
-
     return (
         <section className="bg-ivory text-brown flex min-h-dvh w-full items-center justify-center px-6 pt-16 pb-36 md:px-10 md:pt-20">
             <div className="flex w-full max-w-6xl flex-col items-center gap-12 md:flex-row md:justify-center md:gap-16 lg:gap-24">
                 {/* 🧩 COUPLE IMAGE */}
                 <div className="bg-butter/50 shrink-0 p-3 md:p-4">
-                    <div className="bg-linen flex aspect-3/4 w-[min(82vw,24rem)] items-center justify-center overflow-hidden md:w-[min(40vw,30rem)]">
-                        {coupleImage ? (
-                            <img
-                                src={coupleImage}
-                                alt="Grace and Meg"
-                                className="h-full w-full object-cover"
-                            />
-                        ) : (
-                            <span className="px-2 text-center font-serif text-lg italic md:text-xl">
-                                Couple's Photograph
-                            </span>
-                        )}
+                    <div className="bg-linen aspect-3/4 w-[min(82vw,24rem)] overflow-hidden md:w-[min(40vw,30rem)]">
+                        <img
+                            src={CoupleImage}
+                            alt="Grace and Meg"
+                            className="h-full w-full object-cover"
+                        />
                     </div>
                 </div>
 
