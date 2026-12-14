@@ -19,7 +19,7 @@ const EventPage = () => {
                     <div className="bg-linen aspect-3/4 w-[min(82vw,24rem)] overflow-hidden md:w-[min(40vw,30rem)]">
                         <img
                             src={CoupleImage}
-                            alt="Grace and Meg"
+                            alt="Myko and Grace"
                             className="h-full w-full object-cover"
                         />
                     </div>
@@ -45,13 +45,13 @@ const EventPage = () => {
 
                     {/* 🧩 BRIDE AND GROOM */}
                     <div className="text-cocoa font-serif text-3xl leading-snug md:text-4xl">
-                        <h2>Grace Glorymae Bejec</h2>
+                        <h2>Meg Franco P. Bacal</h2>
 
                         <p className="text-gold my-2 text-4xl leading-tight italic md:text-5xl">
                             &amp;
                         </p>
 
-                        <h2>Meg Franco P. Bacal</h2>
+                        <h2>Grace Glorymae C. Bejec</h2>
                     </div>
 
                     {/* 🧩 WEDDING DESCRIPTION */}

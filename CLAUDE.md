@@ -31,6 +31,7 @@ No test runner is configured.
 - Routes: `/` (EventPage, the landing page), `/details` (DetailsPage), `/theme` (ThemePage) and `/rsvp` (RSVPPage). Any other path redirects to `/`. The pages live in `src/pages/`. Every page is a full content page (there are no placeholders left).
 - Navigation is a fixed pill tab bar at the bottom of the screen (`src/shared/components/Dock.tsx`) driven by the `DOCK_ITEMS` array. To add a page, add its `<Route>` in `AppLayout` and an entry in `DOCK_ITEMS`. `<main>` has no bottom padding, so each page reserves its own space above the dock (all pages use `pb-36`).
 - The active tab is shown by one `bg-cocoa` pill that slides behind the tabs. The tabs are equal-width grid columns, so the pill moves by `activeIndex * 100%` (found by matching `useLocation().pathname` against `DOCK_ITEMS`). Adding a fifth tab means changing `grid-cols-4` and the pill's `w-1/4`.
+- **Envelope intro and music:** `AppLayout` owns the single looping `<audio>` element (`assets/wedding-music.mp3`). `EnvelopeIntro` is a full-screen overlay (`z-60`, above the Dock and music button) shown on every page load; the site renders underneath it. Its open tap calls `play()` inside the click handler, because browsers only allow audio with sound after a user gesture, so don't move the `play()` call into an effect or timeout. `MusicToggle` (fixed top-right) receives `audioRef` and syncs its icon from the audio element's `play`/`pause`/`volumechange` events.
 - Shared, cross-page code goes under `src/shared/` (`layout/`, `components/`, `styles/`).
 
 ## Conventions
